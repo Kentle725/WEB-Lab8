@@ -8,7 +8,8 @@ class HttpTest extends TestCase
    public function testRequest()
    {
        $client = new Client([
-           'base_uri' => 'http://localhost:8080'
+           'base_uri' => "http://host.docker.internal:8080",
+           'timeout'  => 2.0,
        ]);
 
        $response = $client->get('/index.php');

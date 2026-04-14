@@ -1,3 +1,2 @@
 www/vendor
 .env.local
-.env.test
