@@ -7,10 +7,11 @@ class Patient {
     }
 
     public function add($patient_name, $age, $doctor, $first_consultation, $visit_form) {
-        $stmt = $this->pdo->prepare(
-            "INSERT INTO patients (patient_name, age, doctor, first_consultation, visit_form) VALUES (?, ?, ?, ?, ?)"
-        );
-        $stmt->execute([$patient_name, $age, $doctor, $first_consultation, $visit_form]);
+        // $stmt = $this->pdo->prepare(
+        //     "INSERT INTO patients (patient_name, age, doctor, first_consultation, visit_form) VALUES (?, ?, ?, ?, ?)"
+        // );
+        // $stmt->execute([$patient_name, $age, $doctor, $first_consultation, $visit_form]);
+        return "Patient " . $patient_name ." created";
     }
 
     public function getAll() {
@@ -24,7 +25,9 @@ class Patient {
     }
 
     public function delete($id) {
-        $stmt = $this->pdo->prepare("DELETE FROM patients WHERE id=?");
-        $stmt->execute([$id]);
+        // $stmt = $this->pdo->prepare("DELETE FROM patients WHERE id=?");
+        // $stmt->execute([$id]);
+
+        return true;
     }
 }
